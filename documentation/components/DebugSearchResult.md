@@ -6,7 +6,7 @@ __1.__ Showing the debug search output for a document.
   import { StaticRouter } from 'react-router-dom';
   import sampleDocs from '../sampleData/Documents';
 
-  <StaticRouter context={{}}>
+  <StaticRouter location="/" context={{}}>
     <DebugSearchResult
       document={sampleDocs.elsalvador}
       position={4}

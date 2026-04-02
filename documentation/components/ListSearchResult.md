@@ -28,7 +28,7 @@ __2.__ Showing a document with child documents.
 ```js
   import sampleDocs from '../sampleData/Documents';
   import { MemoryRouter } from 'react-router-dom';
-
+  <MemoryRouter>
   <MemoryRouter context={history}>
     <ListSearchResult
       document={sampleDocs.docWithChildren}

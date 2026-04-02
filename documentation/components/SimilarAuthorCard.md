@@ -3,10 +3,10 @@
 __1.__ Simple example.
 
 ```jsx
-  import ExpertDetails from '../../src/components/ExpertDetails';
+  import { ExpertInfo } from '../../src/components/SimilarAuthorCard';
   <SimilarAuthorCard
     expert={
-      new ExpertDetails.ExpertInfo(
+        new ExpertInfo(
         'Jane Goodall',
         'Primatologist',
         'Anthropology',

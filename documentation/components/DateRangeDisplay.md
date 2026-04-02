@@ -37,7 +37,7 @@ __4:__ Example with a specified start and end time that are days apart.
   />
 ```
 
-__3:__ Example with a specified start and end time that are hours apart.
+__5:__ Example with a specified start and end time that are hours apart.
 
 ```jsx
   <DateRangeDisplay
