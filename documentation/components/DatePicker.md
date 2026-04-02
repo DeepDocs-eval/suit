@@ -6,7 +6,7 @@ __1:__ Example showing an inline date picker. Usually it would be in a dialog bo
 ```jsx
   import DateRangeDisplay from '../../src/components/DateRangeDisplay';
 
-  initialState = {
+  state = {
     start: new Date(2018, 6, 19),
     end: new Date(2018, 6, 28),
     open: false,

@@ -7,7 +7,7 @@ is currently on step 3. Steps 4 through 6 are not yet accessible.
 ```jsx
   <WizardSteps
     steps={[
-      new WizardSteps.WizardStep('one', 'Step 1', true, true),
+      new WizardPageDefinition('one', 'Step 1', true, true),
       new WizardSteps.WizardStep('two', 'Step 2', true, true),
       new WizardSteps.WizardStep('three', 'Step 3'),
       new WizardSteps.WizardStep('four', 'Step 4', false),

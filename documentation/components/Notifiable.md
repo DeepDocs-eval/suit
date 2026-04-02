@@ -50,7 +50,7 @@ __1.__ Showing error notification.
               <td style={{ padding: '5px', width: '50%' }}>
                 <button
                   onClick={() => {
-                    Notifiable.warn('It\'s looking meh!');
+                    Notifiable.warn('It\'s looking meh!', true);
                   }}
                   style={{ width: '100%' }}
                 >
@@ -72,7 +72,7 @@ __1.__ Showing error notification.
               <td style={{ padding: '5px', width: '50%' }}>
                 <button
                   onClick={() => {
-                    Notifiable.info('It\'s looking OK!');
+                    Notifiable.info('It\'s looking OK!', true);
                   }}
                   style={{ width: '100%' }}
                 >
@@ -94,7 +94,7 @@ __1.__ Showing error notification.
               <td style={{ padding: '5px', width: '50%' }}>
                 <button
                   onClick={() => {
-                    Notifiable.success('It\'s looking super awesome!');
+                    Notifiable.success('It\'s looking super awesome!', true);
                   }}
                   style={{ width: '100%' }}
                 >

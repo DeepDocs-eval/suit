@@ -5,7 +5,7 @@ __1.__ Simple expert details.
 ```jsx
   <ExpertDetails
     expert={
-      new ExpertDetails.ExpertInfo(
+      new ExpertInfo(
         'Jane Goodall',
         'Primatologist',
         'Anthropology',

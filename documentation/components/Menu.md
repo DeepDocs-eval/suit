@@ -100,9 +100,7 @@ __3.__ Multi-select menu with CHECK ALL | NONE
     }}
     selectAllNone={(allNone) => {
       if (allNone) {
-        const newSelection = menuItemDefs.map((item) => {
-          return item.value;
-        });
+        const newSelection = ['first', 'second', 'third'];
         mySetState({
           selectedItems: newSelection,
         });
